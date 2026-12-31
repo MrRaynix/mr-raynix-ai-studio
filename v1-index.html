@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MR RAYNIX AI STUDIO - V1</title>
+  <link rel="stylesheet" href="v1-style.css">
+</head>
+<body>
+  <header>
+    <h1>MR RAYNIX AI STUDIO <small>V1</small></h1>
+    <a href="index.html">Open V2</a>
+  </header>
+
+  <main>
+    <section>
+      <h2>Character Image Organizer</h2>
+      <label>Character name</label>
+      <input id="v1Name" placeholder="Enter character name">
+      <label>Upload character image</label>
+      <input id="v1Image" type="file" accept="image/*">
+      <img id="v1Preview" alt="Image preview">
+      <button id="v1Save">Save Character</button>
+      <div id="v1Characters"></div>
+    </section>
+
+    <section>
+      <h2>Video Clip Planner</h2>
+      <label>Clip title</label>
+      <input id="v1ClipName" placeholder="Scene or clip title">
+      <label>Clip duration in seconds</label>
+      <input id="v1ClipDuration" type="number" min="1" value="30">
+      <label>Clip description</label>
+      <textarea id="v1ClipDescription" placeholder="Describe the clip..."></textarea>
+      <button id="v1AddClip">Add Clip</button>
+      <div id="v1Clips"></div>
+    </section>
+
+    <section>
+      <h2>Episode Duration Planner</h2>
+      <p id="v1Total">Total: 0 seconds</p>
+      <div class="bar"><div id="v1Bar"></div></div>
+      <p>Maximum planned duration: 20 minutes</p>
+      <button id="v1Export">Export Project JSON</button>
+    </section>
+  </main>
+
+  <footer>MR RAYNIX · V1 CLASSIC ORGANIZER</footer>
+  <script src="v1-app.js"></script>
+</body>
+</html>

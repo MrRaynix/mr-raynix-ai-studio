@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b12">
+  <title>MR RAYNIX AI STUDIO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">MR <span>RAYNIX</span> AI</a>
+    <nav>
+      <a href="#image">Image</a>
+      <a href="#video">Video</a>
+      <a href="#characters">Characters</a>
+      <a href="#episode">Episodes</a>
+      <a href="v1-index.html">V1</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">YOUR CREATIVE WORKSPACE</p>
+      <h1>MR RAYNIX <span>AI STUDIO</span></h1>
+      <p>Create characters, plan cinematic scenes and organize anime episodes.</p>
+      <a class="primary-btn" href="#image">Open Studio</a>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><strong>20 MIN</strong><small>Episode planner limit</small></div>
+      <div class="stat"><strong>4 TOOLS</strong><small>Creative workspaces</small></div>
+      <div class="stat"><strong>V1 + V2</strong><small>Separate versions</small></div>
+    </section>
+
+    <section class="panel" id="image">
+      <h2>01 / Image Studio</h2>
+      <p>Prepare an image prompt for your AI image generator.</p>
+      <label for="imagePrompt">Image prompt</label>
+      <textarea id="imagePrompt" placeholder="Describe your character, environment, lighting and art style..."></textarea>
+      <div class="actions">
+        <button id="copyImage">Copy Prompt</button>
+        <button class="secondary" id="clearImage">Clear</button>
+      </div>
+      <p class="hint">This tool prepares prompts; it does not generate images by itself.</p>
+    </section>
+
+    <section class="panel" id="video">
+      <h2>02 / Video Studio</h2>
+      <p>Build a scene plan for your video production.</p>
+      <label for="sceneName">Scene name</label>
+      <input id="sceneName" placeholder="Example: The First Battle">
+      <label for="sceneDuration">Duration (seconds)</label>
+      <input id="sceneDuration" type="number" min="1" max="1200" value="30">
+      <label for="scenePrompt">Scene instructions</label>
+      <textarea id="scenePrompt" placeholder="Camera movement, character action, background, dialogue..."></textarea>
+      <button id="addScene">Add Scene</button>
+      <div id="sceneList" class="scene-list"></div>
+    </section>
+
+    <section class="panel" id="characters">
+      <h2>03 / Character Studio</h2>
+      <p>Keep character descriptions and reference images together.</p>
+      <label for="characterName">Character name</label>
+      <input id="characterName" placeholder="Character name">
+      <label for="characterDetails">Character design details</label>
+      <textarea id="characterDetails" placeholder="Hair, outfit, colors, personality, powers..."></textarea>
+      <label for="characterImage">Reference image</label>
+      <input id="characterImage" type="file" accept="image/*">
+      <img id="characterPreview" class="preview" alt="Character reference preview">
+      <button id="saveCharacter">Save Character</button>
+      <div id="characterList" class="character-list"></div>
+    </section>
+
+    <section class="panel" id="episode">
+      <h2>04 / Episode Maker</h2>
+      <p>Organize your scenes into an episode of up to 20 minutes.</p>
+      <label for="episodeName">Episode title</label>
+      <input id="episodeName" placeholder="Episode 01 - The Beginning">
+      <div class="episode-meter"><div id="episodeBar"></div></div>
+      <p id="episodeTime">0 / 1200 seconds</p>
+      <button id="exportEpisode">Export Episode Plan (JSON)</button>
+      <p class="hint">Export saves your plan, not a rendered video.</p>
+    </section>
+  </main>
+
+  <footer>MR RAYNIX AI STUDIO · Built for creative planning</footer>
+  <script src="app.js"></script>
+</body>
+</html>
